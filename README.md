@@ -3,7 +3,7 @@
 This is copy trading bot running on several solana dex platform - raydium, meteora, pumpfun, pumpswap.
 To boost bot speed and performance, I have updated bot using Rust programming language.
 In this bot, it tracks the profitable bots fast and copytrade it.
-If you want, I can offer full version and can develop customized advanced project[Advantage: GRPC for tx fetching, direct dex swap, Rust language].
+If you want, I can offer full version and can develop customized advanced project[Advantage: GRPC for tx fetching, direct dex swap, Rust language]. Feel free to reach out of me[Whatsapp: https://wa.me/18107102100, Telegram: https://t.me/JanusCutup, gmail: devcutup@gmail.com]
 
 
 
@@ -93,6 +93,7 @@ TOKEN_PERCENTAGE=1 #percentage
 
 
 ### Contact Information
-- Telegram: https://t.me/DevCutup
-- Whatsapp: https://wa.me/13137423660
+- Gmail: devcutup@gmail.com
+- Telegram: https://t.me/JanusCutup
+- Whatsapp: https://wa.me/18107102100
 - Twitter: https://x.com/devcutup
